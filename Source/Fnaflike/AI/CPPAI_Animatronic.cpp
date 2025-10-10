@@ -1,7 +1,7 @@
 // Fill out your copyright notice in the Description page of Project Settings.
 
 
-#include "AI/CPPAI_Animatronic.h"
+#include "CPPAI_Animatronic.h"
 
 // Sets default values
 ACPPAI_Animatronic::ACPPAI_Animatronic()
